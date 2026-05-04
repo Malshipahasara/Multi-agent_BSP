@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Accidental empty files from mis-run npm/shell commands
+/ai-studio-applet@0.1.0
+/node
+
+# Next.js
+.next/
+out/
+dist/
+
+# Build artifacts
+*.tsbuildinfo
+coverage/
+artifacts/evals/
+
+# Environment
+.env*
+!.env.example
+.local/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Firebase
+.firebase/
+
+# Vercel
+.vercel/
+
+# Turbo
+.turbo/
+
+# MiroFish service
+mirofish-service/.venv/
+mirofish-service/data/
+mirofish-service/__pycache__/
+mirofish-service/**/__pycache__/
+
+# Local history rebuild helpers
+History.txt
+_commit_msgs.json
