@@ -1,0 +1,324 @@
+# Git Commit Messages
+
+Commit subjects from the repository history, ordered from oldest to newest.
+
+- Initial commit
+- feat: Initialize Next.js project with Tailwind CSS
+- plan.md
+- .claude created
+- claude.md changed
+- Refactor code structure for improved readability and maintainability
+- google auth done
+- 6 agent development as M4
+- apis updated
+- env updated
+- Update .env.example
+- finalizing parts
+- Refactor code structure for improved readability and maintainability
+- feat: Implement initial Growth Intelligence Assistant with a chat UI, agent architecture, and artifact rendering components.
+- feat: Introduce Win/Loss agent for competitor analysis and integrate artifact rendering into the chat UI.
+- image uploading fixed
+- Implement feature X to enhance user experience and fix bug Y in module Z
+- Implement code changes to enhance functionality and improve performance
+- Implement feature X to enhance user experience and fix bug Y in module Z
+- state management and memory management
+- ui
+- Implement theme context and provider for dark/light mode support; refactor components to utilize theme context
+- state management and memory management
+- feat: add delete history, follow-up persistence, image display, context fix, and README
+- refactor: remove standalone output configuration from next.config.ts
+- feat: Implement a new authentication page with email/password and Google OAuth sign-in/sign-up, including associated global styles.
+- add skills
+- feat: Update skill descriptions and purposes for A/B Test Orchestrator, Campaign Brief Generator, Channel Strategist, Growth Copywriter, Humanizer, Memory Updater, Growth Loop Orchestrator, Positioning Strategist, UI Renderer, and Visual Artifact Generator
+- add a RAG to chat history
+- feat: Member 3 — Execution Engine (Content + A/B + Outreach)
+- fix: replace fragile theme detection with useTheme() in ExecutionPlan, fix Promise.reject patterns in sub-agents
+- UI update
+- feat: Member 3 — Execution Engine (Content + A/B + Outreach)
+- Wire Memory Extraction Into Chat Completion Flow , Strengthen Query Intent Detection For Execution Stage , Add Robust Empty-State Handling For Artifacts ,  Improve Execution Plan Artifact Usability
+- Close the feedback loop, Add outcome tables in DB, Track cost and latency per run, Normalize tool fallback contracts, Add E2E checks for critical flows, Tighten auth/RLS before production demo
+- refactor: implement signal quality penalties, standardize multimodal image handling, and extract execution intent detection
+- feat: add MiroFish swarm-simulation forecast agent with synthetic fallback
+- add: mds
+- fix bug
+- bug fix
+- bug fixes
+- bug fix
+- Enhance orchestration and refinement process with detailed team roles and feedback integration
+- fix followup queries
+- fixed mobile responsiveness
+- Strengthen signal stability, run metrics, and QA coverage
+- fix: move refine helpers out of Next route module
+- feat: add agent picker and improve sidebar query flow
+- fix: import Check icon for agent selection checkbox
+- fix: add persistent floating hamburger toggle
+- feat: implement query planning and scraping workflow with quality assessment
+- feat: add new query templates for execution engine and mirofish domains
+- feat(mind-map): enrich nodes, 3-level depth, full UX rewrite
+- deploy
+- hugging cafe API
+- feat: add Hugging Face embedding model and update embedding function
+- feat: update Hugging Face model to Qwen3-32B and improve response handling
+- fix: ensure extractText function handles payload correctly
+- refactor: replace GoogleGenAI with Hugging Face integration across multiple agents
+- fix bug
+- added gemini again
+- deploy
+- feat: enhance Gemini integration and remove Hugging Face agent
+- deployment
+- fix(gemini): disable thinking + raise output budget to prevent JSON truncation
+- deploy
+- refactor: update agent logic and improve error handling
+- deploy
+- deploy
+- deploy
+- update dashboard layout and improve mind map generation.
+- deploy
+- Close the growth loop demo
+- fix mirofish full-detail rendering and improve forecast visualization.
+- deploy
+- refine execution plan readability and remove duplicate content.
+- deploy
+- feat(execution): charts, ROI signals at bottom, cleaner variants UI
+- deploy
+- fix(chat): run follow-up when clicking dig-deeper suggestions
+- deploy
+- feat(ui): enhance dashboard with collapsible sidebar, scrollable query bar, and polished agent UI
+- deploy
+- social media
+- deploy
+- fix(sources): validate and prioritize reputable citations
+- deploy
+- fix(ui): restore sidebar toggle and reset query height
+- deploy
+- feat(scraping): add Scrape.do fallback and smarter direct fetch
+- deploy
+- fix(sources): skip placeholder URLs and block junk competitor domains
+- deploy
+- fix(mindmap): close panel X and skip pan on UI chrome
+- feat(ui): stream orchestration log under prompt during run
+- feat: MiroFish sequential interviews, bootstrap fix, Vector Agents seed
+- deploy
+- fix: MiroFish swarm answers actual question instead of reframing it
+- deploy
+- feat(ui): visualize orchestration as pipeline flow
+- deploy
+- feat: add MiroFish Live agent (real VPS 168.144.36.78)
+- Add MiroFish auto-bootstrap; fix run-status (runner_status); trim seed for Groq TPM
+- deploy
+- deploy
+- fix: harden MiroFish Live simulation resolution
+- fix: stabilize MiroFish Live under Groq TPM limits
+- deploy
+- fix: enable strict serialized live interview mode
+- fix: add live posts fallback when interviews fail
+- fix: improve live persona sampling and horizon date display
+- fix: enforce English live insights and untruncate excerpts
+- feat: add Apify Twitter/X signals to trend and competitive agents
+- fix: tune live pipeline for higher persona serialized runs
+- fix: show failed status for unavailable mirofish live runs
+- fix: correct mirofish live completion status reporting
+- fix: make Apify Twitter integration call API reliably
+- feat: add API usage and Steal strategy header tabs
+- fix: surface API errors for execution plan Refine and explain failures
+- fix: Apify default actor id, URL-encode console links, gate debug logs
+- fix: Apify X scraper for Hobby timeout and false handles
+- fix: persist mirofish agent output in saved chat messages
+- chore: follow-up - Initial commit
+- chore: follow-up - feat: Initialize Next.js project with Tailwind CSS
+- chore: follow-up - plan.md
+- chore: follow-up - .claude created
+- chore: follow-up - claude.md changed
+- chore: follow-up - Refactor code structure for improved readability and maintainability
+- chore: follow-up - google auth done
+- chore: follow-up - 6 agent development as M4
+- chore: follow-up - apis updated
+- chore: follow-up - env updated
+- chore: follow-up - Update .env.example
+- chore: follow-up - finalizing parts
+- chore: follow-up - Refactor code structure for improved readability and maintainability
+- chore: follow-up - feat: Implement initial Growth Intelligence Assistant with a chat UI, agent architecture, and artifact rendering components.
+- chore: follow-up - feat: Introduce Win/Loss agent for competitor analysis and integrate artifact rendering into the chat UI.
+- chore: follow-up - image uploading fixed
+- chore: follow-up - Implement feature X to enhance user experience and fix bug Y in module Z
+- chore: follow-up - Implement code changes to enhance functionality and improve performance
+- chore: follow-up - Implement feature X to enhance user experience and fix bug Y in module Z
+- chore: follow-up - state management and memory management
+- chore: follow-up - ui
+- chore: follow-up - Implement theme context and provider for dark/light mode support; refactor components to utilize theme context
+- chore: follow-up - state management and memory management
+- chore: follow-up - feat: add delete history, follow-up persistence, image display, context fix, and README
+- chore: follow-up - refactor: remove standalone output configuration from next.config.ts
+- chore: follow-up - feat: Implement a new authentication page with email/password and Google OAuth sign-in/sign-up, including associated global styles.
+- chore: follow-up - add skills
+- chore: follow-up - feat: Update skill descriptions and purposes for A/B Test Orchestrator, Campaign Brief Generator, Channel Strategist, Growth Copywriter, Humanizer, Memory Updater, Growth Loop Orchestrator, Positioning Strategist, UI Renderer, and Visual Artifact Generator
+- chore: follow-up - add a RAG to chat history
+- chore: follow-up - feat: Member 3 — Execution Engine (Content + A/B + Outreach)
+- chore: follow-up - fix: replace fragile theme detection with useTheme() in ExecutionPlan, fix Promise.reject patterns in sub-agents
+- chore: follow-up - UI update
+- chore: follow-up - feat: Member 3 — Execution Engine (Content + A/B + Outreach)
+- feat: local Postgres auth with Spline sign-in
+- feat: neumorphic dashboard with floating header island
+- test: add coverage for agents, memory, and UI paths
+- feat: dark mode and gradient canvas on auth page
+- ADR governance, fail-fast env config, and living phase checklist
+- Add security hardening and rate limiting.
+- Add CI hooks, native pgvector recall, and extract dashboard UI modules.
+- Wire local MiroFish, fix pgvector migration, and extract session sidebar.
+- Extract chat stream hook and split dashboard UI modules.
+- Add structured logging and Gemini usage cost tracking.
+- Split heavy UI bundles and add stream skeletons.
+- Improve Gemini reliability, PDF export, and strategy mind maps.
+- Improve results clarity, theme tokens, and insight charts.
+- Center API usage and Steal strategy layouts.
+- Fix border shorthand conflict with borderLeft.
+- Add dark-mode logo PNGs for sidebar and auth.
+- Polish light theme, flat nav, and calmer surfaces.
+- Fix auth branding with clean dark wordmark PNG.
+- Unify chat on one composer for queries and follow-ups.
+- Add output quality gates to reduce hallucinated briefs.
+- Update engineering plan v2.0.1 and README onboarding.
+- Add Phase 2 dependencies for query, tracing, and analytics.
+- Extract dashboard hooks and thin the page shell.
+- Mount live agent picker in the sidebar.
+- Wrap production tools with latency logging.
+- Add request correlation, partial OpenTelemetry, and optional analytics.
+- Add performance dashboard, error boundaries, and bundle analysis.
+- Add live agent-team converge animation during research.
+- Add Phase 3B feature flags and evidence schema types.
+- Attach quality, claim-source binding, coverage scores, and trust tiers.
+- Surface evidence meter, coverage radar, trail, and trust badges.
+- Add live orchestrator view, thinking timeline, and mission DAG.
+- Add board mode, strategy canvas, and battlefield hover evidence.
+- Add DOCX export and persist adaptive agent selection.
+- Mark Phase 3 and 3B explainability tasks complete.
+- Add Inngest config and research_jobs schema for async sweeps.
+- Add Inngest research-sweep queue with cancel, progress, and job SSE.
+- Add mission planners, adaptive selection, and wave-aware orchestration.
+- Add Mission Summary, replay, scenario compare, and Force full sweep UI.
+- Add queue metrics, Phase 4 tests, and mark orchestration docs complete.
+- Add Phase 5 schema, flags, and continuous platform tables.
+- Add audit logging for exports and terminal research jobs.
+- Add strategic watchlists, weekly monitoring cron, and health status.
+- Add deterministic alerts, clustered timeline, and competitive trend summary.
+- Add Decision Memory outcomes and cross-session feedback learning.
+- Add Phase 5 continuous platform tests and mark roadmap complete.
+- Add Phase 6 schema, flags, and enterprise workspace tables.
+- Add tenant helper layer, workspace APIs, and workspace switcher.
+- Add RBAC members UI and invite accept/revoke lifecycle.
+- Add demo-safe SAML SSO ACS and workspace SSO config.
+- Add Organization Intelligence Monitor with operational metrics.
+- Add Phase 6 enterprise tests and mark roadmap complete.
+- Add Phase 7 schema, flags, and knowledge graph tables.
+- Add versioned evidence graph store, ingest, and query APIs.
+- Add event-sourced competitor profiles and timeline UI.
+- Add Knowledge Graph Explorer with hybrid search and analytics.
+- Add cross-agent memory and knowledge graph maintenance.
+- Add implementation plans for phases 3b through 7.
+- introduce configurable product view modes to customize intelligence analysis and reporting layouts
+-  move agent selection UI from sidebar to AgentsDrawer component and add scroll reset helper to useHeaderCompress hook
+- edesign AgentProgressGrid UI and remove redundant orchestration metadata display
+- feat(router): enhance intent classification, single-product extraction, and router test suite
+- fix(agents): add secondary text-mode fallback for Gemini JSON and robust market-trends fallback
+- fix(ui): restore equalizer wave animation and immediate prompt view in progress grid
+- feat(profile): add user profile onboarding, memory isolation, and decision tracking
+- feat(profile): add dedicated profile section, signup validation, and memory integration
+- implement report template selection engine, add URL sanitization utilities, and adjust header compression thresholds.
+- fix(watchlists): enforce user_id tenant isolation and dynamic table schema auto-migration
+- feat(navigation): relocate watchlists to top navbar and add executive red delete confirmations
+- feat(ui): add statistical charts and high-contrast chat bar layout across all views
+- style(header): convert agents status pill to unified icon button with badge
+- feat(theme): relocate theme selection to profile settings and update header
+- style(ui): equalize profile card heights, enforce white button text, and solidify dropdown opacity
+- fix(data): fix persistent folder deletion and resolve memory fact string rendering
+- feat(quality): implement Phase X security headers, Zod validation, CSRF, Playwright E2E and WCAG accessibility
+- fix(ui): statically import IntelligenceResults in DashboardWorkspace to prevent ChunkLoadError
+- fix(css): restore missing body selector in globals.css
+- feat(architecture): Option C hybrid foundation with WorkflowExecutor
+- refactor(agents): extract synthesis, mind-map, and prompt assets
+- feat(workflow): add LangGraphExecutor behind default-off feature flag
+- feat(bench): Phase 4 dual-executor corpus and parity report
+- docs(architecture): record Phase 5 hold on LangGraph default-on
+- feat(bench): Phase 5 live sample harness and enablement hold
+- fix(workflow): resolve LangGraph factory under Vitest for flag-on testing
+- Harden output quality gate and offline quality suites.
+- Fix API payload unwrap and harden alerts routes.
+- Make results UI mode-specific and friendlier.
+- Run offline quality suites in CI.
+- Fix auth robot CSP and silence tsconfig baseUrl deprecation.
+- Stop topic bleed and keep conceptual compares on Tier 0.
+- Hide empty developer diagnostics on Tier 0 answers.
+- Add friendly chat error handling
+- Improve routing and clarify results UI
+- Merge pull request #1 from Pasidu-Mihiranga/feature/langgraph-hybrid-architecture
+- Fix ESLint react-hooks plugin config
+- Merge pull request #2 from Pasidu-Mihiranga/feature/langgraph-hybrid-architecture
+- Fix chat composer layout for long multi-line prompts.
+- Add Veracity AI quality master improvement plan.
+- Fix CI typecheck and ignore accidental junk files.
+- Merge pull request #3 from Pasidu-Mihiranga/feature/langgraph-hybrid-architecture
+- phase 1- Implement Phase 1 reasoning foundation for honest, scoped synthesis.
+- phase 2- Make evidence trails claim-bound and suppress untrustworthy decision charts.
+- phase 3- Turn research into intent-driven workflows with adaptive deepening and DD/compare packs.
+- phase 4- Ship ranked decision frames, board packs, feedback learning, and Steal Strategy demotion.
+- phase 5- Ship structured watchlist events, materiality budgets, cadence controls, and alert egress.
+- test: fix phase 6 tests by decoupling pure domain logic from db config
+- feat: complete remaining AI quality improvements (AIQ-016, AIQ-017, AIQ-035)
+- feat: add alert deduplication key and allow Inngest route through middleware
+- docs: update project documentation, roadmaps, and technical plans
+- chore: update configuration files and dependencies
+- feat(db): add schema updates and migrations for market projects and decisions
+- feat(scripts): add utility scripts for database setup and migrations
+- feat(core): implement core domain models, utilities, and custom hooks
+- feat(agents): enhance AI agent execution engine, routines, and mirofish service
+- feat(api): expand API routes for chat, sessions, decisions, and projects
+- feat(ui): update dashboard components, visualizations, and project interface
+- test: add and update test suites for new features and core logic
+- Merge pull request #4 from Pasidu-Mihiranga/refinements-oshadha
+- Wave 0: remove fabricated output, add outbound URL policy, fix flag reads
+- Wave 1: evidence ledger schema and ChartSpec contract
+- Wave 1: ledger modules, extractor span verification, DB-level proof
+- Wave 1: evidence drawer, ChartSpec renderer, honest claim binding
+- Wave 2: GitHub and SEC connectors, change detection, materiality
+- docs: sync TODO and plan with Wave 1 and Wave 2 progress
+- Wave 2: collection run with the no-change short circuit
+- Wave 2: changelog/RSS and pricing-page connectors
+- Wave 3: digest assembly and the since-last-visit surface
+- docs: sync plans with Wave 2 completion and Wave 3 progress
+- Wave 3: bounded conversation context with a guaranteed project-state floor
+- Wave 4: ScenarioBrief contract, scenario persistence, MiroFish hardening
+- Wave 0 complete: real multimodal input and an honest README
+- docs: sync plans with Wave 0 completion and Wave 4 progress
+- Wave 4: scenario runner and result surfaces
+- Wave 4: scenario persistence, and fix a NULL-uniqueness bug
+- docs: sync plans with Wave 4 runner, persistence, and charts
+- Wave 3: wire the dashboard and evidence drawer into the app
+- docs: sync plans with dashboard wiring
+- Wave 3 complete: mount the dashboard and prove it end to end
+- docs: record Wave 3 completion and the canonical_entities ownership gap
+- Fix MiroFish client auth and pin the Node version
+- Wave 4: make the Swarm Lab reachable
+- docs: sync TODO with the scenario routes
+- Connect the evidence pipeline to real projects
+- Connect nine orphaned modules to the running app
+- Persist research claims through the verifier
+- Fix entity ownership, add GDELT and FRED, schedule refresh
+- docs: sync plans with the ownership fix, connectors, and scheduling
+- docs: correct the Explain status in the TODO
+- Close the three remainders: evidence pack, artifact methodology, brief review
+- docs: sync plans with the evidence pack, artifact methodology, and brief review
+- Add activity timeline, artifact attachment, and swarm follow-up
+- docs: sync TODO with the timeline, attachment, and follow-up
+- Typed market events, entity correction, and fix a bundling bug the live run found
+- docs: sync TODO with typed events, entity correction, and the live run
+- Mount four UI components that were built but unreachable
+- Plain language layer, glossary, and a full setup guide
+- Add AGENTS.md and TOUR.md, and sweep stale claims from the docs
+- Generate and store the rolling conversation summary
+- Stop benchmark artifacts dirtying the tree on every test run
+- Add a seeded development login
+- Reject the published AUTH_SECRET placeholder in production
+- Stop tab views centring inside an already-centred shell
+- Pin the sign-in page to dark without hijacking the saved theme
+- Replace the eight-command database setup with one idempotent migrate
+- Merge pull request #7 from Pasidu-Mihiranga/refinements-oshadha
